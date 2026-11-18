@@ -1,5 +1,5 @@
 
-# Rufus Terminal — Developer Wiki
+# Rufus Terminal // Developer Wiki
 
 Welcome to the technical documentation of Rufus Terminal.
 
